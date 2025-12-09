@@ -1,0 +1,1242 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header y Navegación */
+.header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #2F51BC;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.logo-img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-link i {
+    margin-right: 8px;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: #2F51BC;
+    color: white;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Sección Hero */
+.hero {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #2F51BC 0%, #1a337c 100%);
+    color: white;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: #FFD166;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #FFD166;
+    color: #333;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #ffc233;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Sección Features */
+.features {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #2F51BC;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: #2F51BC;
+    margin-bottom: 20px;
+}
+
+.feature-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.feature-description {
+    color: #666;
+}
+
+/* Sección Team Preview */
+.team-preview {
+    padding: 80px 0;
+    background-color: #f0f4ff;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.team-member {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.member-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 5px solid #f0f4ff;
+}
+
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.member-name {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #2F51BC;
+}
+
+.member-role {
+    color: #666;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: transparent;
+    color: #2F51BC;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border: 2px solid #2F51BC;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #2F51BC;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    background-color: #2F51BC;
+    color: white;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.footer-logo img {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.footer-logo .logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.footer-text {
+    max-width: 600px;
+    margin: 0 auto 20px;
+    opacity: 0.9;
+}
+
+.footer-copyright {
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .features-grid, .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+    
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 80px;
+        flex-direction: column;
+        background-color: white;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 20px 0;
+    }
+    
+    .nav-menu.active {
+        left: 0;
+    }
+    
+    .nav-link {
+        margin: 10px 0;
+        justify-content: center;
+    }
+    
+    .features-grid, .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+}
+/* Estilos adicionales para la página de evidencia */
+.evidence-section {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.evidence-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.evidence-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.evidence-header {
+    padding: 30px 30px 20px;
+    text-align: center;
+    background-color: #f0f4ff;
+}
+
+.evidence-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px;
+    border: 5px solid white;
+}
+
+.evidence-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.evidence-name {
+    font-size: 1.5rem;
+    color: #2F51BC;
+    margin-bottom: 5px;
+}
+
+.evidence-role {
+    color: #666;
+    font-style: italic;
+}
+
+.evidence-content {
+    padding: 30px;
+}
+
+.evidence-content ul {
+    margin: 15px 0 20px 20px;
+}
+
+.evidence-content li {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+/* Responsive para la página de evidencia */
+@media (max-width: 992px) {
+    .evidence-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .evidence-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Estilos adicionales para las páginas personales */
+.personal-page {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.personal-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.personal-info {
+    text-align: center;
+    border-right: 1px solid #eee;
+    padding-right: 40px;
+}
+
+.personal-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 5px solid #f0f4ff;
+}
+
+.personal-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.personal-info h2 {
+    color: #2F51BC;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.personal-info p {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.personal-details h2 {
+    color: #2F51BC;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.personal-details h3 {
+    color: #333;
+    margin: 25px 0 15px;
+    font-size: 1.4rem;
+}
+
+.personal-details p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.personal-details ul {
+    margin: 15px 0 20px 20px;
+}
+
+.personal-details li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Estilos para las páginas Nosotros y Lecciones */
+.about-section, .lessons-section {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.about-content, .lessons-content {
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.about-content h2, .lessons-content h2 {
+    color: #2F51BC;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.about-content h3, .lessons-content h3 {
+    color: #333;
+    margin: 25px 0 15px;
+    font-size: 1.4rem;
+}
+
+.about-content p, .lessons-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.about-content ul, .lessons-content ul {
+    margin: 15px 0 20px 20px;
+}
+
+.about-content li, .lessons-content li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Estilos específicos para la página Nosotros */
+.mission-vision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.mission-card, .vision-card {
+    background-color: #f0f4ff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.mission-card h3, .vision-card h3 {
+    color: #2F51BC;
+    margin-bottom: 15px;
+}
+
+/* Estilos para la página Lecciones */
+.lesson-card {
+    background-color: #f0f4ff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.lesson-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.lesson-card h3 {
+    color: #2F51BC;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.lesson-card h3 i {
+    margin-right: 10px;
+}
+
+.lesson-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Responsive para páginas personales, nosotros y lecciones */
+@media (max-width: 992px) {
+    .personal-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .personal-info {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+        padding-right: 0;
+        padding-bottom: 40px;
+        margin-bottom: 40px;
+    }
+    
+    .mission-vision {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .personal-content, .about-content, .lessons-content {
+        padding: 20px;
+    }
+}
+/* Estilos para la sección ¿Qué es la Comunicación? */
+.communication-section {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.communication-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.communication-text p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+.importance-list {
+    margin: 25px 0;
+    list-style: none;
+}
+
+.importance-list li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.importance-list i {
+    color: #2F51BC;
+    margin-right: 10px;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.communication-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para la sección Temáticas del Trimestre */
+.themes-section {
+    padding: 80px 0;
+    background-color: #f0f4ff;
+}
+
+.themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.theme-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.theme-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.theme-icon {
+    font-size: 2.5rem;
+    color: #2F51BC;
+    margin-bottom: 20px;
+}
+
+.theme-title {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #2F51BC;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.theme-description {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Estilos para la sección Sobre Nosotros (preview) */
+.about-preview {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.about-preview-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-preview-text p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+.about-preview-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .communication-content,
+    .about-preview-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .communication-image,
+    .about-preview-image {
+        order: -1;
+    }
+    
+    .themes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .themes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .theme-title {
+        min-height: auto;
+    }
+}
+/* Estilos para las tarjetas de equipo en la página Nosotros */
+.team-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 40px 0 60px;
+}
+
+.team-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.team-card-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 5px solid #f0f4ff;
+}
+
+.team-card-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team-card h3 {
+    color: #2F51BC;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.team-card-role {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.team-card-description {
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+/* Estilos para el texto "Sobre Nosotros" */
+.about-us-text {
+    margin: 60px 0;
+    padding: 40px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    border-left: 5px solid #2F51BC;
+}
+
+.about-us-text h3 {
+    color: #2F51BC;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.about-us-text p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+/* Estilos para Misión y Visión en página Nosotros */
+.mission-vision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.mission-card, .vision-card {
+    background-color: #f0f4ff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.mission-card h3, .vision-card h3 {
+    color: #2F51BC;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mission-card h3 i, .vision-card h3 i {
+    margin-right: 10px;
+}
+
+/* Responsive para página Nosotros */
+@media (max-width: 992px) {
+    .team-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .mission-vision {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .team-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-us-text {
+        padding: 25px;
+    }
+    
+    .team-card {
+        padding: 25px;
+    }
+}
+/* Estilos para las citas de estudiantes en Lecciones */
+.student-quotes-section {
+    margin-bottom: 60px;
+    padding: 40px;
+    background-color: #f0f4ff;
+    border-radius: 10px;
+}
+
+.section-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #555;
+}
+
+.quotes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.quote-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.quote-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.quote-header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #2F51BC;
+    color: white;
+}
+
+.quote-photo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 15px;
+    border: 3px solid white;
+}
+
+.quote-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.quote-author h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.author-role {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    color: white;
+}
+
+.quote-content {
+    padding: 25px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote-content blockquote {
+    margin: 0 0 20px 0;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-left: 4px solid #2F51BC;
+    font-style: italic;
+    line-height: 1.6;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.quote-explanation h4 {
+    margin: 0 0 10px 0;
+    color: #2F51BC;
+    font-size: 1.1rem;
+}
+
+.quote-explanation p {
+    margin: 0;
+    line-height: 1.6;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* Estilos para la sección de lecciones (existente) */
+.lessons-list-section {
+    margin-top: 60px;
+}
+
+/* Ajustes para las tarjetas de lecciones existentes */
+.lesson-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+    border-left: 5px solid #2F51BC;
+}
+
+.lesson-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.lesson-card h3 {
+    color: #2F51BC;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.lesson-card h3 i {
+    margin-right: 10px;
+}
+
+.lesson-card p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.lesson-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    color: #666;
+    font-size: 0.9rem;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.lesson-meta i {
+    margin-right: 5px;
+}
+
+/* Responsive para la página Lecciones */
+@media (max-width: 992px) {
+    .quotes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .student-quotes-section {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .quotes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .student-quotes-section {
+        padding: 20px;
+    }
+    
+    .quote-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+    }
+    
+    .quote-photo {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .quote-content {
+        padding: 20px;
+    }
+    
+    .lesson-card {
+        padding: 20px;
+    }
+}
+/* Estilos para las evidencias en páginas personales */
+.evidence-item {
+    margin-bottom: 40px;
+    padding: 25px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    border-left: 4px solid #2F51BC;
+}
+
+.evidence-item h3 {
+    color: #2F51BC;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 1.4rem;
+}
+
+.evidence-item h3 i {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+.evidence-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+.evidence-pdf, .evidence-link {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+}
+
+.pdf-preview, .link-preview {
+    display: flex;
+    align-items: center;
+}
+
+.pdf-icon {
+    font-size: 3rem;
+    color: #e74c3c;
+    margin-right: 20px;
+}
+
+.link-icon {
+    font-size: 3rem;
+    color: #2F51BC;
+    margin-right: 20px;
+}
+
+.pdf-info h4, .link-info h4 {
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.pdf-info p, .link-info p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.evidence-description {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.evidence-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 0.9rem;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.evidence-info i {
+    margin-right: 5px;
+}
+
+.evidence-item .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.evidence-item .btn-secondary i {
+    margin-right: 8px;
+}
+
+/* Información adicional */
+.additional-info {
+    margin-top: 50px;
+    padding: 30px;
+    background-color: #f0f4ff;
+    border-radius: 10px;
+}
+
+.additional-info h3 {
+    color: #2F51BC;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.additional-info p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.additional-info ul {
+    margin: 15px 0 25px 20px;
+}
+
+.additional-info li {
+    margin-bottom: 10px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Responsive para evidencias */
+@media (max-width: 768px) {
+    .evidence-item {
+        padding: 20px;
+    }
+    
+    .evidence-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .additional-info {
+        padding: 20px;
+    }
+    
+    .pdf-preview, .link-preview {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .pdf-icon, .link-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
